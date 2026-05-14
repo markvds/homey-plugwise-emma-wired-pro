@@ -11,6 +11,9 @@ Plugwise Emma Wired Pro is a thermostat that communicates with a heating device 
 ## Zigbee interview
 I placed a Zigbee interview output in `docs/zigbee-interview.json`.
 
+Extra information can be found at the Zigbee2MQTT website:
+https://www.zigbee2mqtt.io/devices/170-01.html
+
 ## App features
 
 - Action: Set the target temperature of the thermostat
