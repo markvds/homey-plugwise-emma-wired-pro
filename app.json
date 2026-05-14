@@ -2,9 +2,8 @@
   "_comment": "This file is generated. Please edit .homeycompose/app.json instead.",
   "id": "net.vandersanden.homey.plugwise.emma",
   "version": "1.0.0",
-  "compatibility": ">=12.4.0",
+  "compatibility": ">=5.0.0",
   "sdk": 3,
-  "runtime": "nodejs",
   "platforms": [
     "local"
   ],
@@ -17,6 +16,8 @@
   "category": [
     "climate"
   ],
+  "brandColor": "#0078A8",
+  "support": "mailto:mark@vandersanden.net",
   "permissions": [],
   "images": {
     "small": "/assets/images/small.png",
@@ -26,5 +27,64 @@
   "author": {
     "name": "Mark van der Sanden",
     "email": "mark@vandersanden.net"
-  }
+  },
+  "drivers": [
+    {
+      "id": "emma-wired-pro",
+      "name": {
+        "en": "Emma Wired Pro"
+      },
+      "class": "thermostat",
+      "platforms": [
+        "local"
+      ],
+      "connectivity": [
+        "zigbee"
+      ],
+      "capabilities": [
+        "measure_temperature",
+        "measure_humidity",
+        "target_temperature"
+      ],
+      "capabilitiesOptions": {
+        "target_temperature": {
+          "min": 5,
+          "max": 30,
+          "step": 0.5
+        }
+      },
+      "zigbee": {
+        "manufacturerName": "Plugwise",
+        "productId": "170-01",
+        "endpoints": {
+          "1": {
+            "clusters": [
+              0,
+              3,
+              513,
+              1026,
+              1029
+            ],
+            "bindings": [
+              513,
+              1026,
+              1029
+            ]
+          }
+        },
+        "learnmode": {
+          "image": "/drivers/emma-wired-pro/assets/images/pairing.png",
+          "instruction": {
+            "en": "Press the upper button on the device for 5 seconds.",
+            "nl": "Houd de bovenste knop van het apparaat 5 seconden ingedrukt."
+          }
+        }
+      },
+      "images": {
+        "small": "/drivers/emma-wired-pro/assets/images/small.png",
+        "large": "/drivers/emma-wired-pro/assets/images/large.png",
+        "xlarge": "/drivers/emma-wired-pro/assets/images/xlarge.png"
+      }
+    }
+  ]
 }

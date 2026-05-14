@@ -1,9 +1,8 @@
 {
   "id": "net.vandersanden.homey.plugwise.emma",
   "version": "1.0.0",
-  "compatibility": ">=12.4.0",
+  "compatibility": ">=5.0.0",
   "sdk": 3,
-  "runtime": "nodejs",
   "platforms": [
     "local"
   ],
@@ -16,6 +15,8 @@
   "category": [
     "climate"
   ],
+  "brandColor": "#0078A8",
+  "support": "mailto:mark@vandersanden.net",
   "permissions": [],
   "images": {
     "small": "/assets/images/small.png",
