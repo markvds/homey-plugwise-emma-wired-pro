@@ -1,0 +1,29 @@
+{
+  "id": "measure_temperature_above",
+  "title": {
+    "en": "Room temperature !{{is|is not}} above ...",
+    "nl": "Kamertemperatuur !{{is|is niet}} hoger dan ..."
+  },
+  "titleFormatted": {
+    "en": "Room temperature !{{is|is not}} above [[value]] °C",
+    "nl": "Kamertemperatuur !{{is|is niet}} hoger dan [[value]] °C"
+  },
+  "args": [
+    {
+      "type": "device",
+      "name": "device",
+      "filter": "driver_id=emma-wired-pro"
+    },
+    {
+      "type": "number",
+      "name": "value",
+      "title": {
+        "en": "Temperature (°C)",
+        "nl": "Temperatuur (°C)"
+      },
+      "min": -50,
+      "max": 100,
+      "step": 0.5
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "measure_humidity_above",
+  "title": {
+    "en": "Humidity !{{is|is not}} above ...",
+    "nl": "Luchtvochtigheid !{{is|is niet}} hoger dan ..."
+  },
+  "titleFormatted": {
+    "en": "Humidity !{{is|is not}} above [[value]] %",
+    "nl": "Luchtvochtigheid !{{is|is niet}} hoger dan [[value]] %"
+  },
+  "args": [
+    {
+      "type": "device",
+      "name": "device",
+      "filter": "driver_id=emma-wired-pro"
+    },
+    {
+      "type": "number",
+      "name": "value",
+      "title": {
+        "en": "Humidity (%)",
+        "nl": "Luchtvochtigheid (%)"
+      },
+      "min": 0,
+      "max": 100,
+      "step": 1
+    }
+  ]
+}
