@@ -1,6 +1,7 @@
 {
   "name": "net.vandersanden.homey.plugwise.emma",
   "version": "1.0.0",
+  "license": "MIT",
   "main": "app.js",
   "scripts": {
     "lint": "eslint --ext .js,.ts --ignore-path .gitignore ."

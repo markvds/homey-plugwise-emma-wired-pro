@@ -3,20 +3,23 @@
   "version": "1.0.0",
   "compatibility": ">=5.0.0",
   "sdk": 3,
+  "license": "MIT",
   "platforms": [
     "local"
   ],
   "name": {
-    "en": "Plugwise Emma"
+    "en": "Plugwise Emma Wired Pro"
   },
   "description": {
-    "en": "Adds Zigbee support for Plugwise Emma"
+    "en": "Adds Zigbee support for Plugwise Emma Wired Pro",
+    "nl": "Voegt Zigbee-ondersteuning toe voor Plugwise Emma Wired Pro"
   },
   "category": [
     "climate"
   ],
   "brandColor": "#0078A8",
-  "support": "mailto:mark@vandersanden.net",
+  "support": "https://github.com/markvds/homey-plugwise-emma-wired-pro/issues",
+  "source": "https://github.com/markvds/homey-plugwise-emma-wired-pro",
   "permissions": [],
   "images": {
     "small": "/assets/images/small.png",
@@ -24,7 +27,6 @@
     "xlarge": "/assets/images/xlarge.png"
   },
   "author": {
-    "name": "Mark van der Sanden",
-    "email": "mark@vandersanden.net"
+    "name": "Mark van der Sanden"
   }
 }
